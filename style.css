@@ -1,0 +1,29 @@
+@import url("fonts/fonts.css");
+:root { --bg: #000; --surface: #1c1c1e; --text: #f5f5f7; --sub: #a1a1a6; --line: #3a3a3c; --accent: #ffd60a; }
+@media (prefers-color-scheme: light) { :root { --bg: #fff; --surface: #f2f2f7; --text: #0a0a0a; --sub: #5e5e63; --line: #d8d8de; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; }
+header .brand svg { height: 56px; width: auto; display: block; }
+nav { display: flex; gap: 20px; font-size: 15px; font-weight: 600; }
+nav a { text-decoration: none; color: var(--sub); }
+nav a[aria-current="page"], nav a:hover { color: var(--text); }
+h1 { font-size: 40px; line-height: 1.15; margin: 24px 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 24px 0 4px; }
+p, li { color: var(--text); }
+.lead { font-size: 20px; color: var(--sub); }
+.muted { color: var(--sub); font-size: 15px; }
+.hero { text-align: center; padding: 40px 0 16px; }
+.hero svg.logo { width: min(520px, 100%); height: auto; }
+.icon { width: 120px; height: 120px; border-radius: 27px; overflow: hidden; margin: 8px auto 0; }
+.pill { display: inline-block; margin-top: 20px; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #000; font-weight: 800; text-decoration: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 32px 0; }
+.card { background: var(--surface); border-radius: 18px; padding: 18px; }
+.card b { display: block; font-size: 17px; margin-bottom: 4px; }
+.card span { color: var(--sub); font-size: 15px; }
+.box { background: var(--surface); border-radius: 14px; padding: 16px 18px; }
+footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; padding-bottom: 40px; display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; color: var(--sub); }
+footer a { color: var(--sub); }
